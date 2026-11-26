@@ -1,0 +1,35 @@
+# Compiled output
+*.class
+out/
+bin/
+target/
+build/
+
+# Packages
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+hs_err_pid*
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# Gradle
+.gradle/
+
+# OS
+.DS_Store
+Thumbs.db
